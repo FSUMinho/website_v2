@@ -7,7 +7,7 @@ const cars = [
         name: 'FSUM 01',
         year: '2026',
         logo: fsum01('logo.svg'),
-        logoWhite: fsum01('logo_white.png'),
+        logoWhite: fsum01('logo_white.svg'),
         cover: fsum01('cover.jpg'),
         hero: fsum01('herov2.jpg'),
         aboutImage: fsum01('about.jpg'),
