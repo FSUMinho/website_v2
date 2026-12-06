@@ -71,6 +71,10 @@
 
         "sponsors": {
             "title": "Patrocinadores",
+            "description": "Conheça quem nos ajuda a levar este projeto mais longe.",
+            "select-car": "Selecione um carro",
+            "invite-title": "Torna-se parceiro da FSUMinho",
+            "invite-description": "Descobra como a sua empresa pode apoiar o desenvolvimento dos nossos carros.",
             "partner": "Parceiros",
             "inst": "Parceiros Institucionais",
             "software": "Parceiros de Software"
