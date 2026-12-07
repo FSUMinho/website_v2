@@ -79,6 +79,57 @@ export const fsum01Sponsors = {
     ]
 };
 
+const fsum02Sponsors = {
+    Diamond: [
+        { name: "Santander", img: "/sponsors/santander.svg", url: "https://www.fundacaosantanderportugal.pt/" },
+    ],
+    Gold: [
+        { name: "Kroftools", img: "/sponsors/kroftools.png", url: "https://www.kroftools.com/en/" },
+        { name: "Althima", img: "/sponsors/althima.png", url: "https://althima.com/pt" },
+        { name: "Altair", img: "/sponsors/altair.png", url: "https://altair.com/" },
+        { name: "Piep", img: "/sponsors/piep.png", url: "https://www.piep.pt/" },
+        { name: "Clube Automóvel do Minho", img: "/sponsors/cam.png", url: "https://www.facebook.com/clubeautomovelminho/?locale=pt_PT" },
+    ],
+    Silver: [
+        { name: "Cachapuz", img: "/sponsors/cachapuz.png", url: "https://www.cachapuz.com/" },
+        { name: "Agovi", img: "/sponsors/agovi.png", url: "https://agovi.pt/" },
+        { name: "Etma Metal Parts", img: "/sponsors/etma.png", url: "https://www.etma.pt/" },
+        { name: "Cadflow", img: "/sponsors/cadflow.png", url: "https://www.cadflow.pt/" },
+        { name: "Quantal", img: "/sponsors/quantal.png", url: "https://www.quantal.pt/" },
+    ],
+    Bronze: [
+        { name: "Addvolt", img: "/sponsors/addvolt.png", url: "https://addvolt.com/" },
+        { name: "Kvaser", img: "/sponsors/kvaser.png", url: "https://www.kvaser.com/" },
+        { name: "Adamastor", img: "/sponsors/adamastor.jpg", url: "https://www.adamastor.com.pt/home" },
+        { name: "Loctite", img: "/sponsors/loctite.png", url: "https://www.henkel-adhesives.com/pt/pt/empresa/as-nossas-marcas/loctite-new-we.html" },
+        { name: "CNC4A", img: "/sponsors/cnc4a.jpg", url: "https://www.cnc4a.com/" },
+        { name: "Donelab", img: "/sponsors/donelab.png", url: "https://www.donelab.pt/" },
+        { name: "Moura Laser", img: "/sponsors/moura-laser.png", url: "https://www.mouralaser.pt/pt/" },
+        { name: "Edaetech", img: "/sponsors/edaetech.png", url: "https://edaetech.pt/pt-pt/" },
+        { name: "Coficab", img: "/sponsors/COFICAB.png", url: "https://www.coficab.pt/" },
+        { name: "Norelem", img: "/sponsors/norelem.png", url: "https://norelem.es/pt" },
+        { name: "Marple", img: "/sponsors/marple.png", url: "https://www.marpledata.com/" },        
+        { name: "Bosch", img: "/sponsors/bosch.png", url: "https://www.bosch.pt/" },
+    ],
+    partners: [
+        { name: "Tecnogial", img: "/sponsors/tecnogial.png", url: "https://tecnogial.pt/" },
+        { name: "Navarra", img: "/sponsors/navarra.png", url: "https://navarraaluminio.com/" },        
+        { name: "FDS", img: "/sponsors/fds.png", url: "https://www.fds.pt/" },
+        { name: "Catim", img: "/sponsors/catim.png", url: "https://www.catim.pt/" },
+        { name: "Botnroll", img: "/sponsors/botnroll.jpg", url: "https://www.botnroll.com/pt/" },
+        { name: "Metalotrofa", img: "/sponsors/metalotrofa.png", url: "https://www.metalotrofa.com/" },
+    ],
+    software: [
+        
+    ],    
+    institutions: [
+        { name: "DEM", img: "/sponsors/dem.png", url: "https://dem.uminho.pt/" },
+        { name: "UMinho", img: "/sponsors/uminho.png", url: "https://www.uminho.pt/" },
+        { name: "EEUM", img: "/sponsors/eeum.png", url: "https://www.eng.uminho.pt/pt" },
+        { name: "GEPE", img: "/sponsors/gepe.png", url: "https://www.gepe.dei.uminho.pt/" },
+    ]
+};
+
 export const sponsors = {
     FSUM01: {
         logo: '/garage/fsum01/logo_white.svg',
@@ -86,8 +137,6 @@ export const sponsors = {
     },
     FSUM02: {
         logo: '/garage/fsum02/fsum02_logo_white.svg',
-        sponsors: {
-            
-        },
+        sponsors: fsum02Sponsors,
     },
 };
