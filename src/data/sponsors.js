@@ -138,5 +138,5 @@ export const sponsors = {
     FSUM02: {
         logo: '/garage/fsum02/fsum02_logo_white.svg',
         sponsors: fsum02Sponsors,
-    },
+    }
 };

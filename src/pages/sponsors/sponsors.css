@@ -12,7 +12,6 @@ html, body {
 
 .sponsors-header {
     position: relative;
-    overflow: hidden;
     background-color: #1e1e1e;
     padding: 80px 16px 70px;
     text-align: center;
@@ -52,45 +51,52 @@ html, body {
 
 .sponsors-car-selector {
     position: relative;
-    display: flex;
-    justify-content: center;
-    gap: clamp(8px, 3vw, 24px);
     width: fit-content;
     max-width: 100%;
     margin-inline: auto;
-    padding: 6px 12px;
+}
+
+.sponsors-car-selector > button,
+.sponsors-car-selector .dropdown-menu {
     background-color: #151515;
     border-radius: 12px;
     border: 1px solid rgba(255, 255, 255, 0.258);
 }
 
 .sponsors-car-selector button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-sizing: border-box;
+    width: 100%;
     min-height: 44px;
-    padding: 6px;
-    border: 0;
-    background: transparent;
+    margin: 0;
+    padding: 6px 12px;
     cursor: pointer;
 }
 
-.sponsors-car-selector img {
+.sponsors-car-logo {
     display: block;
     width: clamp(112px, 32vw, 200px);
     height: auto;
-    transition: opacity 180ms ease;
 }
 
-@media (hover: hover) {
-    .sponsors-car-selector button[aria-pressed="false"]:hover img {
-        opacity: 0.85;
-    }
+.sponsors-car-selector .dropdown-menu {
+    box-sizing: border-box;
+    width: 100%;
+    max-height: 50vh;
+    overflow-y: auto;
+    margin-top: 4px;
+    padding: 0;
 }
 
-.sponsors-car-selector button[aria-pressed="false"]:focus-visible img {
-    opacity: 0.85;
+.sponsors-car-selector button:hover {
+    background-color: #303030;
 }
 
-.sponsors-car-selector button[aria-pressed="false"] img {
-    opacity: 0.65;
+.sponsors-car-selector button:focus-visible {
+    outline: 2px solid white;
+    outline-offset: -3px;
 }
 
 .sponsors-container {

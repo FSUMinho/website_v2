@@ -1,5 +1,5 @@
 import './sponsors.css';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { sponsors } from '../../data/sponsors';
 import { useTranslation } from 'react-i18next';
 import Title from '../../components/title/title';
@@ -8,9 +8,30 @@ import { Link } from 'react-router-dom';
 
 export { fsum01Sponsors as sponsors } from '../../data/sponsors';
 
+const cars = Object.keys(sponsors);
+
 const Sponsors = () => {
     const { t } = useTranslation();
-    const [selectedCar, setSelectedCar] = useState('FSUM01');
+    const [selectedCar, setSelectedCar] = useState(cars[0]);
+    const [dropdownOpen, setDropdownOpen] = useState(false);
+    const dropdownRef = useRef(null);
+    const triggerRef = useRef(null);
+
+    useEffect(() => {
+        if (!dropdownOpen) return;
+
+        const handlePointerDown = (event) => {
+            if (!dropdownRef.current?.contains(event.target)) setDropdownOpen(false);
+        };
+
+        document.addEventListener('pointerdown', handlePointerDown);
+        return () => document.removeEventListener('pointerdown', handlePointerDown);
+    }, [dropdownOpen]);
+
+    const closeDropdown = () => {
+        setDropdownOpen(false);
+        triggerRef.current?.focus();
+    };
     
     const translateTierName = (tier) => {
         switch(tier) {
@@ -47,23 +68,53 @@ const Sponsors = () => {
             <div className="sponsors-header">
                 <Title size="h1" title={t('sponsors.title')} />
                 <p className="sponsors-subtitle">{t('sponsors.description')} </p>
-                <p id="sponsors-car-label">{t('sponsors.select-car')}</p>
-                <div className="sponsors-car-selector" role="group" aria-labelledby="sponsors-car-label">
-                    {Object.entries(sponsors).map(([car, { logo }]) => (
-                        <button
-                            key={car}
-                            type="button"
-                            title={car}
-                            aria-pressed={selectedCar === car}
-                            onClick={() => setSelectedCar(car)}
+                {cars.length > 1 && (
+                    <>
+                        <p id="sponsors-car-label">{t('sponsors.select-car')}</p>
+                        <div
+                            className="sponsors-car-selector"
+                            ref={dropdownRef}
+                            onBlur={(event) => {
+                                if (!event.currentTarget.contains(event.relatedTarget)) setDropdownOpen(false);
+                            }}
+                            onKeyDown={(event) => {
+                                if (dropdownOpen && event.key === 'Escape') closeDropdown();
+                            }}
                         >
-                            <img src={logo} alt={car} />
-                        </button>
-                    ))}
-                </div>
+                            <button
+                                id="sponsors-car-trigger"
+                                type="button"
+                                ref={triggerRef}
+                                aria-labelledby="sponsors-car-label sponsors-car-trigger"
+                                aria-expanded={dropdownOpen}
+                                aria-controls="sponsors-car-options"
+                                onClick={() => setDropdownOpen(open => !open)}
+                            >
+                                <img className="sponsors-car-logo" src={sponsors[selectedCar].logo} alt={selectedCar} />
+                                <img className={dropdownOpen ? 'arrow rotate' : 'arrow'} src="/archive_assets/arrow.png" alt="" />
+                            </button>
+                            <ul id="sponsors-car-options" className={`dropdown-menu ${dropdownOpen ? 'open' : ''}`}>
+                                {cars.filter(car => car !== selectedCar).map(car => (
+                                    <li key={car}>
+                                        <button
+                                            type="button"
+                                            tabIndex={dropdownOpen ? 0 : -1}
+                                            onClick={() => {
+                                                setSelectedCar(car);
+                                                closeDropdown();
+                                            }}
+                                        >
+                                            <img className="sponsors-car-logo" src={sponsors[car].logo} alt={car} />
+                                        </button>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </>
+                )}
             </div>
             <div className="sponsors-container">
-                {Object.entries(sponsors[selectedCar].sponsors)
+                {Object.entries(sponsors[selectedCar]?.sponsors ?? {})
                     .map(([tier, sponsorsList]) => (
                         <div key={tier} className="sponsor-tier-container">
                             <h2 className="sponsor-tier-title">
