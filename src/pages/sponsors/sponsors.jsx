@@ -6,8 +6,6 @@ import Title from '../../components/title/title';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 
-export { fsum01Sponsors as sponsors } from '../../data/sponsors';
-
 const cars = Object.keys(sponsors);
 
 const Sponsors = () => {

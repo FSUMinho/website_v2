@@ -7,7 +7,7 @@ export const fsum01Sponsors = {
         { name: "Kroftools", img: "/sponsors/kroftools.png", url: "https://www.kroftools.com/en/" },
         { name: "Piep", img: "/sponsors/piep.png", url: "https://www.piep.pt/" },
         { name: "Jasil", img: "/sponsors/jasil.png", url: "https://jasil.com/" },
-        { name: "Clube Automóvel do Minho", img: "/sponsors/cam.png", url: "https://www.facebook.com/clubeautomovelminho/?locale=pt_PT"},
+        { name: "Clube Automóvel do Minho", img: "/sponsors/cam.png", url: "https://www.facebook.com/clubeautomovelminho/?locale=pt_PT"}
     ],
     Silver: [
         { name: "Tesla", img: "/sponsors/tesla.png", url: "https://www.tesla.com/pt_pt" },
@@ -18,7 +18,7 @@ export const fsum01Sponsors = {
         { name: "Inegi", img: "/sponsors/inegi.png", url: "https://www.inegi.pt/pt/"},
         { name: "Quantal", img: "/sponsors/quantal.png", url: "https://www.quantal.pt/"},
         { name: "Etma Metal Parts", img: "/sponsors/etma.png", url: "https://www.etma.pt/"},
-        { name: "Cachapuz", img: "/sponsors/cachapuz.png", url: "https://www.cachapuz.com/"},
+        { name: "Cachapuz", img: "/sponsors/cachapuz.png", url: "https://www.cachapuz.com/"}
     ],
     Bronze: [
         { name: "Bosch", img: "/sponsors/bosch.png", url: "https://www.bosch.pt/" },
@@ -64,7 +64,7 @@ export const fsum01Sponsors = {
         { name: "FABINVENTORS", img: "/sponsors/fabinventors.png", url: "https://fabinventors.com/"},
         { name: "Servilaser", img: "/sponsors/servilaser.jpg", url: "https://www.servilaser.pt/" },
         { name: "FilFogo", img: "/sponsors/filfogo.png", url: "http://www.grupofilfogo.com/" },
-        { name: "Igus", img: "/sponsors/igus.png", url: "https://www.igus.pt/" },
+        { name: "Igus", img: "/sponsors/igus.png", url: "https://www.igus.pt/" }
 
     ],
     software: [
@@ -75,27 +75,27 @@ export const fsum01Sponsors = {
         { name: "GEPE", img: "/sponsors/gepe.png", url: "https://www.gepe.dei.uminho.pt/" },
         { name: "DEM", img: "/sponsors/dem.png", url: "https://dem.uminho.pt/" },
         { name: "IPDJ", img: "/sponsors/ipdj.jpg", url: "https://ipdj.gov.pt/" },
-        { name: "Câmara Municipal de Braga", img: "/sponsors/cm_braga.png", url: "https://www.cm-braga.pt/" },
+        { name: "Câmara Municipal de Braga", img: "/sponsors/cm_braga.png", url: "https://www.cm-braga.pt/" }
     ]
 };
 
 const fsum02Sponsors = {
     Diamond: [
-        { name: "Santander", img: "/sponsors/santander.svg", url: "https://www.fundacaosantanderportugal.pt/" },
+        { name: "Santander", img: "/sponsors/santander.svg", url: "https://www.fundacaosantanderportugal.pt/" }
     ],
     Gold: [
         { name: "Kroftools", img: "/sponsors/kroftools.png", url: "https://www.kroftools.com/en/" },
         { name: "Althima", img: "/sponsors/althima.png", url: "https://althima.com/pt" },
         { name: "Altair", img: "/sponsors/altair.png", url: "https://altair.com/" },
         { name: "Piep", img: "/sponsors/piep.png", url: "https://www.piep.pt/" },
-        { name: "Clube Automóvel do Minho", img: "/sponsors/cam.png", url: "https://www.facebook.com/clubeautomovelminho/?locale=pt_PT" },
+        { name: "Clube Automóvel do Minho", img: "/sponsors/cam.png", url: "https://www.facebook.com/clubeautomovelminho/?locale=pt_PT" }
     ],
     Silver: [
         { name: "Cachapuz", img: "/sponsors/cachapuz.png", url: "https://www.cachapuz.com/" },
         { name: "Agovi", img: "/sponsors/agovi.png", url: "https://agovi.pt/" },
         { name: "Etma Metal Parts", img: "/sponsors/etma.png", url: "https://www.etma.pt/" },
         { name: "Cadflow", img: "/sponsors/cadflow.png", url: "https://www.cadflow.pt/" },
-        { name: "Quantal", img: "/sponsors/quantal.png", url: "https://www.quantal.pt/" },
+        { name: "Quantal", img: "/sponsors/quantal.png", url: "https://www.quantal.pt/" }
     ],
     Bronze: [
         { name: "Addvolt", img: "/sponsors/addvolt.png", url: "https://addvolt.com/" },
@@ -109,7 +109,7 @@ const fsum02Sponsors = {
         { name: "Coficab", img: "/sponsors/COFICAB.png", url: "https://www.coficab.pt/" },
         { name: "Norelem", img: "/sponsors/norelem.png", url: "https://norelem.es/pt" },
         { name: "Marple", img: "/sponsors/marple.png", url: "https://www.marpledata.com/" },        
-        { name: "Bosch", img: "/sponsors/bosch.png", url: "https://www.bosch.pt/" },
+        { name: "Bosch", img: "/sponsors/bosch.png", url: "https://www.bosch.pt/" }
     ],
     partners: [
         { name: "Tecnogial", img: "/sponsors/tecnogial.png", url: "https://tecnogial.pt/" },
@@ -117,25 +117,25 @@ const fsum02Sponsors = {
         { name: "FDS", img: "/sponsors/fds.png", url: "https://www.fds.pt/" },
         { name: "Catim", img: "/sponsors/catim.png", url: "https://www.catim.pt/" },
         { name: "Botnroll", img: "/sponsors/botnroll.jpg", url: "https://www.botnroll.com/pt/" },
-        { name: "Metalotrofa", img: "/sponsors/metalotrofa.png", url: "https://www.metalotrofa.com/" },
+        { name: "Metalotrofa", img: "/sponsors/metalotrofa.png", url: "https://www.metalotrofa.com/" }
     ],
     software: [
-        { name: "IPG Automotive", img: "/sponsors/ipg_automotive.svg", url: "https://www.ipg-automotive.com/" },        
+        { name: "IPG Automotive", img: "/sponsors/ipg_automotive.svg", url: "https://www.ipg-automotive.com/" }      
     ],    
     institutions: [
         { name: "DEM", img: "/sponsors/dem.png", url: "https://dem.uminho.pt/" },
         { name: "UMinho", img: "/sponsors/uminho.png", url: "https://www.uminho.pt/" },
         { name: "EEUM", img: "/sponsors/eeum.png", url: "https://www.eng.uminho.pt/pt" },
-        { name: "GEPE", img: "/sponsors/gepe.png", url: "https://www.gepe.dei.uminho.pt/" },
+        { name: "GEPE", img: "/sponsors/gepe.png", url: "https://www.gepe.dei.uminho.pt/" }
     ]
 };
 
 export const sponsors = {
-    FSUM01: {
+    fsum01: {
         logo: '/garage/fsum01/logo_white.svg',
         sponsors: fsum01Sponsors,
     },
-    FSUM02: {
+    fsum02: {
         logo: '/garage/fsum02/fsum02_logo_white.svg',
         sponsors: fsum02Sponsors,
     }

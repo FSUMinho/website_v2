@@ -43,16 +43,7 @@ const Home = () => {
        ],
      };
 
-    const all_sponsors = Object.values(sponsors).flatMap(car =>
-        Object.values(car.sponsors).flat()
-    );
-
-    const sponsors_by_name = new Map(
-        all_sponsors.map(sponsor => [sponsor.name, sponsor])
-    );
-
-    const base_sponsor_logos = [...sponsors_by_name.values()];
-
+    const base_sponsor_logos = Object.values(sponsors.fsum01.sponsors).flat();
     const sponsor_logos_for_infinite_scroll = [
         ...base_sponsor_logos,
         ...base_sponsor_logos,
