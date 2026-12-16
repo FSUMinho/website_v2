@@ -120,7 +120,7 @@ const fsum02Sponsors = {
         { name: "Metalotrofa", img: "/sponsors/metalotrofa.png", url: "https://www.metalotrofa.com/" },
     ],
     software: [
-        
+        { name: "IPG Automotive", img: "/sponsors/ipg_automotive.svg", url: "https://www.ipg-automotive.com/" },        
     ],    
     institutions: [
         { name: "DEM", img: "/sponsors/dem.png", url: "https://dem.uminho.pt/" },
