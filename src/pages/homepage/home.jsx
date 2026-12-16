@@ -6,7 +6,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css"; 
 import "slick-carousel/slick/slick-theme.css";
 import Title from '../../components/title/title';
-import { sponsors } from '../sponsors/sponsors';
+import { sponsors } from '../../data/sponsors';
 import { Helmet } from 'react-helmet';
 import { Link } from 'react-router-dom';
 
@@ -43,7 +43,7 @@ const Home = () => {
        ],
      };
 
-    const base_sponsor_logos = Object.values(sponsors).flat();
+    const base_sponsor_logos = Object.values(sponsors.fsum01.sponsors).flat();
     const sponsor_logos_for_infinite_scroll = [
         ...base_sponsor_logos,
         ...base_sponsor_logos,

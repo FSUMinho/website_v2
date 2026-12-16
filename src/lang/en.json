@@ -71,6 +71,10 @@
 
         "sponsors": {
             "title": "Sponsors",
+            "description": "Meet the people who help us take this project further.",
+            "select-car": "Select a car",
+            "invite-title": "Become a FSUMinho partner",
+            "invite-description": "Discover how your company can support the development of our cars.",
             "partner": "Partners",
             "inst": "Institutional Partners",
             "software": "Software Partners"
