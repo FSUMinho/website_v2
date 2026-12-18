@@ -40,7 +40,7 @@ export const fsum01Sponsors = {
         { name: "CVR", img: "/sponsors/cvr.jpg", url: "https://www.cvresiduos.pt/" },
         { name: "Edaetech", img: "/sponsors/edaetech.png", url: "https://edaetech.pt/pt-pt/" },
         { name: "Casa das Jantes", img: "/sponsors/casa_jantes.png", url: "https://casadasjantes.pt/" },
-        { name: "Addvolt", img: "/sponsors/addvolt.png", url: "https://addvolt.com/" },
+        { name: "Carrier", img: "/sponsors/carrier.png", url: "https://addvolt.com/" },
         { name: "Agovi", img: "/sponsors/agovi.png", url: "https://agovi.pt/" },
         { name: "Ricardo & Barbosa", img: "/sponsors/ricardo_barbosa.png", url: "https://www.ricardo-barbosa.com/pt/"},
         { name: "Fluke", img: "/sponsors/fluke.png", url: "https://www.fluke.com/pt-pt"},
@@ -98,7 +98,7 @@ const fsum02Sponsors = {
         { name: "Quantal", img: "/sponsors/quantal.png", url: "https://www.quantal.pt/" }
     ],
     Bronze: [
-        { name: "Addvolt", img: "/sponsors/addvolt.png", url: "https://addvolt.com/" },
+        { name: "Carrier", img: "/sponsors/carrier.png", url: "https://addvolt.com/" },
         { name: "Kvaser", img: "/sponsors/kvaser.png", url: "https://www.kvaser.com/" },
         { name: "Adamastor", img: "/sponsors/adamastor.jpg", url: "https://www.adamastor.com.pt/home" },
         { name: "Loctite", img: "/sponsors/loctite.png", url: "https://www.henkel-adhesives.com/pt/pt/empresa/as-nossas-marcas/loctite-new-we.html" },

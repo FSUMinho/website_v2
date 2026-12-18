@@ -10,7 +10,7 @@ const cars = Object.keys(sponsors);
 
 const Sponsors = () => {
     const { t } = useTranslation();
-    const [selectedCar, setSelectedCar] = useState(cars[0]);
+    const [selectedCar, setSelectedCar] = useState(cars.includes('fsum02') ? 'fsum02' : cars[0]);
     const [dropdownOpen, setDropdownOpen] = useState(false);
     const dropdownRef = useRef(null);
     const triggerRef = useRef(null);
